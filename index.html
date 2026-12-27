@@ -56,7 +56,7 @@ footer{border-top:1px solid var(--line);padding:36px 0;color:var(--muted)}.foot{
 <span class="k">type</span> <span class="f">Developer</span> <span class="k">struct</span> {
   Name  <span class="s">"Raj Kumar G"</span>
   Stack []<span class="k">string</span>{
-    <span class="s">"Go"</span>, <span class="s">"PostgreSQL"</span>,
+    <span class="s">"Go"</span>, <span class="s">"PostgreSQL"</span>
     <span class="s">"Redis"</span>, <span class="s">"Kafka"</span>,
     <span class="s">"Docker"</span>, <span class="s">"Azure"</span>,
   }
@@ -114,3 +114,4 @@ const so=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting)links.f
 addEventListener('scroll',()=>{const h=document.documentElement;document.getElementById('progress').style.width=(h.scrollTop/(h.scrollHeight-h.clientHeight)*100)+'%'},{passive:true});
 if(matchMedia('(pointer:fine)').matches){const glow=document.getElementById('glow');addEventListener('pointermove',e=>{glow.style.left=e.clientX+'px';glow.style.top=e.clientY+'px'},{passive:true});document.querySelectorAll('.card').forEach(card=>{card.addEventListener('pointermove',e=>{const r=card.getBoundingClientRect(),x=(e.clientX-r.left)/r.width-.5,y=(e.clientY-r.top)/r.height-.5;card.style.transform='perspective(900px) rotateX('+(-y*5)+'deg) rotateY('+(x*5)+'deg) translateY(-7px)'});card.addEventListener('pointerleave',()=>card.style.transform='')})}
 </script></body></html>
+<script>document.querySelectorAll('a[href^="mailto:"]').forEach(a=>{a.href='mailto:g.rajkumar.dev@gmail.com';if(a.textContent.includes('@'))a.textContent='g.rajkumar.dev@gmail.com'});document.querySelectorAll('a[href*="wa.me/"]').forEach(a=>a.href='https://wa.me/916309815376');</script>
