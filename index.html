@@ -115,3 +115,22 @@ addEventListener('scroll',()=>{const h=document.documentElement;document.getElem
 if(matchMedia('(pointer:fine)').matches){const glow=document.getElementById('glow');addEventListener('pointermove',e=>{glow.style.left=e.clientX+'px';glow.style.top=e.clientY+'px'},{passive:true});document.querySelectorAll('.card').forEach(card=>{card.addEventListener('pointermove',e=>{const r=card.getBoundingClientRect(),x=(e.clientX-r.left)/r.width-.5,y=(e.clientY-r.top)/r.height-.5;card.style.transform='perspective(900px) rotateX('+(-y*5)+'deg) rotateY('+(x*5)+'deg) translateY(-7px)'});card.addEventListener('pointerleave',()=>card.style.transform='')})}
 </script></body></html>
 <script>document.querySelectorAll('a[href^="mailto:"]').forEach(a=>{a.href='mailto:g.rajkumar.dev@gmail.com';if(a.textContent.includes('@'))a.textContent='g.rajkumar.dev@gmail.com'});document.querySelectorAll('a[href*="wa.me/"]').forEach(a=>a.href='https://wa.me/916309815376');</script>
+<!-- Expanded portfolio tracks -->
+<style>.tracks{width:min(1240px,92%);margin:0 auto 72px;padding:32px;border:1px solid rgba(255,255,255,.13);border-radius:24px;background:rgba(255,255,255,.04);color:#eef6ff;font-family:Inter,system-ui,sans-serif}.tracks h2{margin-top:0}.tracks .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:18px}.tracks article{padding:20px;border:1px solid rgba(255,255,255,.13);border-radius:18px}.tracks a{color:#7dd3fc}.badge{display:inline-block;padding:4px 10px;border-radius:999px;background:#f59e0b;color:#111;font-weight:700}</style>
+<section class="tracks" id="tracks" aria-labelledby="tracks-title">
+<h2 id="tracks-title">Languages, Lifecycle and Upcoming Tracks</h2>
+<p>Alongside Go (Golang), my development experience includes <strong>Python</strong>, <strong>Java</strong>, and <strong>C# with .NET</strong>. This work is presented through <strong>Madhila Tech</strong> as a personal, non-commercial portfolio; no products or paid services are sold on this site.</p>
+<div class="grid">
+<article><h3>Python</h3><p>Backend services, automation, APIs and data-processing utilities.</p></article>
+<article><h3>Java</h3><p>Robust backend applications, APIs and enterprise-style service development.</p></article>
+<article><h3>C# / .NET</h3><p>Modern .NET applications and APIs built with C#.</p></article>
+<article><h3>Full Lifecycle Delivery</h3><p>End-to-end software development covering requirements and design, implementation, bug fixing, verification, testing, deployment, release support and ongoing maintenance and support.</p></article>
+</div>
+<h3>Coming Soon</h3>
+<div class="grid">
+<article><span class="badge">Coming Soon</span><h4>Data Engineering</h4><p>A dedicated Data Engineering track is in preparation.</p></article>
+<article><span class="badge">Coming Soon</span><h4>Data Science</h4><p>A dedicated Data Science track is in preparation.</p></article>
+<article><span class="badge">Coming Soon</span><h4>SAP</h4><p>A dedicated SAP track is in preparation.</p></article>
+</div>
+<p>Connect with me on <a href="https://www.linkedin.com/in/raj-kumar-g-5735233b5" rel="me noopener" target="_blank">LinkedIn — Raj Kumar G</a>.</p>
+</section>
