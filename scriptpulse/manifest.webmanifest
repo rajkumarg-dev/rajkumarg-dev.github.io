@@ -1,0 +1,18 @@
+{
+ "name": "ScriptPulse",
+ "short_name": "ScriptPulse",
+ "start_url": "./",
+ "scope": "./",
+ "display": "standalone",
+ "background_color": "#070d1a",
+ "theme_color": "#ec4899",
+ "description": "Free creator tool: paste your reel or video script to estimate speaking time, check the hook and structure, find over-long sentences and split the script into teleprompter chunks \u2014 no sign-up.",
+ "icons": [
+  {
+   "src": "icon.svg",
+   "sizes": "any",
+   "type": "image/svg+xml",
+   "purpose": "any"
+  }
+ ]
+}
