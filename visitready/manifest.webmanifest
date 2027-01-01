@@ -1,0 +1,18 @@
+{
+ "name": "VisitReady",
+ "short_name": "VisitReady",
+ "start_url": "./",
+ "scope": "./",
+ "display": "standalone",
+ "background_color": "#070d1a",
+ "theme_color": "#22c55e",
+ "description": "Free tool for clinics, salons and service businesses: build a clear appointment-confirmation message with date, arrival time, location and a bring-list, ready to send on WhatsApp \u2014 data stays on your device.",
+ "icons": [
+  {
+   "src": "icon.svg",
+   "sizes": "any",
+   "type": "image/svg+xml",
+   "purpose": "any"
+  }
+ ]
+}
