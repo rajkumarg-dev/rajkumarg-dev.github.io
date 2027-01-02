@@ -1,0 +1,18 @@
+{
+ "name": "BriefNest",
+ "short_name": "BriefNest",
+ "start_url": "./",
+ "scope": "./",
+ "display": "standalone",
+ "background_color": "#070d1a",
+ "theme_color": "#2563eb",
+ "description": "Free project-brief builder: describe your website, store, app or backend requirement with must-have features, budget range and timeline, then send a clear brief on WhatsApp and get an accurate quote faster \u2014 nothing uploaded.",
+ "icons": [
+  {
+   "src": "icon.svg",
+   "sizes": "any",
+   "type": "image/svg+xml",
+   "purpose": "any"
+  }
+ ]
+}
