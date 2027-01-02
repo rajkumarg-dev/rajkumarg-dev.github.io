@@ -1,0 +1,18 @@
+{
+ "name": "DayClose",
+ "short_name": "DayClose",
+ "start_url": "./",
+ "scope": "./",
+ "display": "standalone",
+ "background_color": "#070d1a",
+ "theme_color": "#f59e0b",
+ "description": "Free day-closing tool for kirana, grocery and local shops: enter cash, UPI, card and credit sales, expenses and the counted till to see total sales and whether the cash matches \u2014 then share the summary on WhatsApp. Data stays on your device.",
+ "icons": [
+  {
+   "src": "icon.svg",
+   "sizes": "any",
+   "type": "image/svg+xml",
+   "purpose": "any"
+  }
+ ]
+}
